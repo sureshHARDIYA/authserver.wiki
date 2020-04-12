@@ -36,6 +36,7 @@ dialect="mysql"
 INTROSPECTION_URL=[AUTH SERVER URI]/token/introspection
 CLIENT_SECRET=global_secret
 CLIENT_ID=global
+PORT=3000
 ```
 
 # Configuring Web client
