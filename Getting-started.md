@@ -26,7 +26,7 @@ dialect="mysql"
 ```
 2. Your `MySQL` database with the `users` table with required rows should be there. Read more about `users` table from [here]().
 3. Start your authentication server. `node src/index.js` or `yarn start`.
-4. The communication only takes place over `HTTPS`. So, I used `ngrok` to forward `http` to `https`. Read more how to install and use `ngrok` [here](https://ngrok.com/).
+4. The communication only takes place over `HTTPS`. So, Both the `WEBCLIENT` and `AUTH SERVER` needs to be running at https. `I used `ngrok` to forward `HTTP` to `https`. Read more how to install and use `ngrok` [here](https://ngrok.com/).
 
 # Configuring `Resource server`
 1. Create a `.env` file. It should at least contain the following variables. You can change `PORT` to your available port.
